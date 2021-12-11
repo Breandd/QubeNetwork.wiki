@@ -20,4 +20,6 @@ Qube Network is a community focused company. We want to reflect that in our prod
 
 # Theming
 
--- COMING SOON --
+## Colors
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc euismod ex ut turpis pulvinar feugiat. Maecenas sit amet vestibulum orci. Vivamus eu aliquam arcu. Proin lacinia vitae tellus vel faucibus.
+<img src="https://github.com/Breandd/images/blob/main/Color%20Palette.png">
