@@ -32,3 +32,11 @@ Qube Network is a community focused company. We want to reflect that in our prod
 </table>
 </div>
 
+## Typography
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc euismod ex ut turpis pulvinar feugiat. Maecenas sit amet vestibulum orci. Vivamus eu aliquam arcu. Proin lacinia vitae tellus vel faucibus. Aliquam sit amet risus eget eros hendrerit suscipit ac non elit. Nulla pharetra tellus sit amet massa dapibus rutrum. Quisque scelerisque leo sit amet sapien molestie, eu tincidunt nunc dapibus. Sed eu neque a nulla malesuada mattis in non sem. Vestibulum eu tincidunt purus.
+
+## Shapes
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc euismod ex ut turpis pulvinar feugiat. Maecenas sit amet vestibulum orci. Vivamus eu aliquam arcu. Proin lacinia vitae tellus vel faucibus. Aliquam sit amet risus eget eros hendrerit suscipit ac non elit. Nulla pharetra tellus sit amet massa dapibus rutrum. Quisque scelerisque leo sit amet sapien molestie, eu tincidunt nunc dapibus. Sed eu neque a nulla malesuada mattis in non sem. Vestibulum eu tincidunt purus.
+
