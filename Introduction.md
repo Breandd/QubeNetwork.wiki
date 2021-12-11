@@ -21,5 +21,10 @@ Qube Network is a community focused company. We want to reflect that in our prod
 # Theming
 
 ## Colors
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc euismod ex ut turpis pulvinar feugiat. Maecenas sit amet vestibulum orci. Vivamus eu aliquam arcu. Proin lacinia vitae tellus vel faucibus.
-<img src="https://github.com/Breandd/images/blob/main/Color%20Palette.png">
+
+<div>
+
+<p style="display: inline-block; width: 30%;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc euismod ex ut turpis pulvinar feugiat. Maecenas sit amet vestibulum orci. Vivamus eu aliquam arcu. Proin lacinia vitae tellus vel faucibus.</p>
+<img src="https://github.com/Breandd/images/blob/main/Color%20Palette.png" style="display: inline-block; width: 30%;">
+</div>
+
