@@ -5,12 +5,12 @@ Qube Network is a company that wants to bring the "average Joe" to the MetaVerse
 # Principles
 Qube Network is a community focused company. We want to reflect that in our product and have conducted 6 design principles to keep our design goals in line.
 
-<img src="https://github.com/Breandd/images/blob/main/Principle%20-%20Be%20Friends.png" width="450">
-<img src="https://github.com/Breandd/images/blob/main/Principle%20-%20Be%20Visual.png" width="450">
-<img src="https://github.com/Breandd/images/blob/main/Principle%20-%20Be%20Transparant.png" width="450">
-<img src="https://github.com/Breandd/images/blob/main/Principle%20-%20Be%20Intuitive.png" width="450">
-<img src="https://github.com/Breandd/images/blob/main/Principle%20-%20Be%20Helpful.png" width="450">
-<img src="https://github.com/Breandd/images/blob/main/Principle%20-%20Be%20Creative.png" width="450">
+<img src="https://github.com/Breandd/images/blob/main/Principle%20-%20Be%20Friends.png" width="400">
+<img src="https://github.com/Breandd/images/blob/main/Principle%20-%20Be%20Visual.png" width="400">
+<img src="https://github.com/Breandd/images/blob/main/Principle%20-%20Be%20Transparant.png" width="400">
+<img src="https://github.com/Breandd/images/blob/main/Principle%20-%20Be%20Intuitive.png" width="400">
+<img src="https://github.com/Breandd/images/blob/main/Principle%20-%20Be%20Helpful.png" width="400">
+<img src="https://github.com/Breandd/images/blob/main/Principle%20-%20Be%20Creative.png" width="400">
 
 
 
